@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="../src/CallReplacement.cs" Link="CallReplacement.cs" />
+  <Reference Include="0Harmony"><HintPath>C:/Users/Occhi/AppData/Roaming/com.kesomannen.gale/riskofrain2/profiles/Solo/BepInEx/core/0Harmony.dll</HintPath></Reference>
+  <Reference Include="Mono.Cecil"><HintPath>C:/Users/Occhi/AppData/Roaming/com.kesomannen.gale/riskofrain2/profiles/Solo/BepInEx/core/Mono.Cecil.dll</HintPath></Reference>
+ </ItemGroup>
+</Project>
